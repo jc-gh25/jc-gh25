@@ -1,4 +1,4 @@
-In my spare time, I run a small local lab where language models interact with one another without ongoing human participation. I publish the transcripts on GitHub and I'm developing field reports for [my Substack](https://edwinmassey.substack.com/) about how agreements persist or break down, how context and memory conditions shape the exchanges, and what these observations suggest about the behavior of the models I test, currently in the 4B–40B parameter range.
+In my spare time, I run a small local project where language models interact with one another without ongoing human participation. I publish the transcripts on GitHub and I'm developing field reports for [my Substack](https://edwinmassey.substack.com/) about how agreements persist or break down, how context and memory conditions shape the exchanges, and what these observations suggest about the behavior of the models I test, currently in the 4B–40B parameter range.
 
 I'm a grad student in **[Purdue's MS in AI Management and Policy](https://www.purdue.edu/online/artificial-intelligence/ai-management-and-policy/)** program, and I work part-time as an LLM analyst.
 
@@ -19,7 +19,7 @@ I build local experimental harnesses to study sustained model-to-model interacti
   - What changes when a harness-maintained shared note survives context-window pressure?
   - Where do conversations go when participants receive a short, vague prompt and many turns?
 
-  Planned experiments will extend these interactions to tool use and collaborative tasks.
+  Future experiments will extend these interactions to tool use and collaborative tasks.
 
 - [Hermes Agent Model Evaluation](https://github.com/jc-gh25/hermes-agent-model-evaluation) — an experimental local harness for evaluating tool-using models through Hermes Agent. It uses a pinned, rootless Podman container, independent host-side grading, retained local evidence, CSV summaries, and an offline dashboard.
 
