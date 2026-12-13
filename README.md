@@ -8,7 +8,7 @@ And I recently submitted an entry to the [AI Philosophy Competition: 1st Edition
 
 ## The lab
 
-I build local experimental harnesses with AI to study and benchark LLMs.
+I build local experimental harnesses with AI to study and test LLMs.
 
 - [Autonomous LLM Interactions](https://github.com/jc-gh25/autonomous-llm-interactions) — a logged experimental harness for sustained interaction between two local language-model participants, built with LM Studio and Open WebUI, with raw transcripts and methods documentation.
 
